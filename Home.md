@@ -2,7 +2,7 @@
 
 ## Pages
 
-[Design](Design.md)
+[Design](Design)
 
 ## License
 
